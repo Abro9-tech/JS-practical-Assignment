@@ -1,4 +1,4 @@
-# JS Practical Assignment — First-Year Student
+# JS Practical Assignment — First-Year Companion
 
 ##  Overview
 This project is an interactive **First-Year Student Companion App**.  
