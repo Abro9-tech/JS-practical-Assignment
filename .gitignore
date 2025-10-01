@@ -1,0 +1,9 @@
+# Ignore system files
+*.log
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store
+
+# Ignore docker files (optional)
+.dockerignore
