@@ -1,22 +1,21 @@
-# JS Practical Assignment — First-Year Companion
+# JS Practical Assignment — First-Year Student
 
-## 📖 Overview
+##  Overview
 This project is an interactive **First-Year Student Companion App**.  
 It introduces JavaScript concepts such as DOM manipulation, prompts, console logging, and event handling.
 
-## 🗂️ Project Structure
-usiu-first-year-companion/
-│
-├── public/
-│ ├── index.html # Main UI with greeting, estimator, buttons
-│ ├── script.js # JavaScript logic
-│ └── styles.css # Styling
-└── Dockerfile # Docker configuration
 
-markdown
-Copy code
+##  Project Structure
 
-## 🚀 Running Locally
+- **public/**
+  - `index.html` — Main UI with greeting, estimator, buttons  
+  - `styles.css` — Styling for the page  
+  - `script.js` — JavaScript logic  
+- **Dockerfile** — Docker configuration  
+- **README.md** — Documentation  
+
+
+##  Running Locally
 1. Open `public/index.html` in a browser.  
    OR  
 2. Run inside Docker:
@@ -24,7 +23,7 @@ Copy code
 ```sh
 docker build -t usiu-companion .
 docker run -d -p 8081:80 --name js-site usiu-companion
-Open 👉 http://localhost:8081
+Open  http://localhost:8081
 
 Features
 Prompts for student’s name and displays greeting.
